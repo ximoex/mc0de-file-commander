@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-file-commander",
+  "version": "1.0.0",
+  "description": "Plan local file operations and exclusively copy top-level files",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-file-commander.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-file-commander/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-file-commander.cjs",
+  "bin": {
+    "mc0de-file-commander": "./mc0de-file-commander.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-file-commander.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "file-commander",
+    "file",
+    "commander"
+  ]
+}
